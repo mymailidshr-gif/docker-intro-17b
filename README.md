@@ -112,3 +112,37 @@ Hero Vired – Postgraduate Program in Multi Cloud Architecture \& DevOps
 
 Batch: 17B
 
+
+
+\## Screenshots
+
+
+
+\### 1. Dockerfile
+
+!\[Dockerfile](screenshots/01-dockerfile.png)
+
+
+
+\### 2. Three Containers on Different Ports
+
+!\[Three Containers](screenshots/02-three-containers.png)
+
+
+
+\### 3. Browser Test
+
+!\[Browser Test](screenshots/03-browser-test.png)
+
+
+
+\### 4. Docker Hub Repository
+
+!\[Docker Hub](screenshots/04-dockerhub-v3.png)
+
+
+
+\### 5. Docker Push and Pull
+
+!\[Docker Push and Pull](screenshots/05-docker-push-pull.png)
+
